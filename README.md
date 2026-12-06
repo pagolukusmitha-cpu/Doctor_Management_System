@@ -73,13 +73,6 @@ python run_website.py
 
 ![Management Dashboard](screenshots/management_dashboard.png)
 
-### Attendance Management
-
-![Attendance Management](screenshots/attendance.png)
-
-### Leave Management
-
-![Leave Management](screenshots/leave_management.png)
 
 ## 🔮 Future Enhancements
 
