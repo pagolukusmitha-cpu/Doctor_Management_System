@@ -59,19 +59,19 @@ python run_website.py
 
 ### Login Page
 
-![Login Page](screenshots/Screenshot 2026-11-26 203430.png)
+![Login Page](screenshots/Screenshot2026-11-26203430.png)
 
 ### Admin Dashboard
 
-![Admin Dashboard](screenshots/Screenshot 2026-11-26 194519.png)
+![Admin Dashboard](screenshots/Screenshot2026-11-26194519.png)
 
 ### Doctor Dashboard
 
-![Doctor Dashboard](screenshots/Screenshot 2026-11-26 194557.png)
+![Doctor Dashboard](screenshots/Screenshot2026-11-26194557.png)
 
 ### Management Dashboard
 
-![Management Dashboard](screenshots/Screenshot 2026-11-26 194938.png)
+![Management Dashboard](screenshots/Screenshot2026-11-26194938.png)
 
 
 ## 🔮 Future Enhancements
